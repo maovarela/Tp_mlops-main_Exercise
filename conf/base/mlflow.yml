@@ -12,7 +12,7 @@
 # =============================================================================
 
 server:
-  mlflow_tracking_uri: mlruns
+  mlflow_tracking_uri: https://dagshub.com/maovarela/Tp_mlops-main_Exercise.mlflow
   credentials: null
   request_header_provider:
     type: null
